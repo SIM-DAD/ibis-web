@@ -385,3 +385,15 @@ code { font-family: var(--type); }
 @media (max-width: 640px) {
   .transcript h1 br { display: none; }
 }
+
+/* Skip link and 44 px tap targets (checklist A04, C01) */
+.skip { display: inline-flex; align-items: center; min-height: 44px; }
+main:focus { outline: none; }
+.nav-brand, .oss-item { min-height: 44px; }
+.oss-item { align-items: center; }
+.footer-links a { display: inline-flex; align-items: center; min-height: 44px; }
+.footer-links { row-gap: 0; }
+/* Subpages: back links, brand links, and footer links at 44 px (checklist C01) */
+.nav-back, .log-page .back, .log-page .top > a, .foot .links a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
+.footer-links a { min-width: 44px; }
+.foot .links { row-gap: 0; }
