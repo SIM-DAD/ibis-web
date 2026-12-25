@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ibis. Private, Local Transcription for Windows.</title>
+  <title>Ibis. Private, Local Transcription for Windows and macOS.</title>
   <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
   <meta name="description" content="Ibis watches a folder on your computer and transcribes every audio file automatically using AI that runs entirely offline. No cloud. No subscription. One-time purchase. Coming soon.">
-  <meta property="og:title" content="Ibis. Private, Local Transcription for Windows.">
+  <meta property="og:title" content="Ibis. Private, Local Transcription for Windows and macOS.">
   <meta property="og:description" content="Your recordings stay on your machine. Automatic AI transcription that never touches the internet.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://useibis.app/img/social-share.png">
   <meta property="og:url" content="https://useibis.app">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Ibis. Private, Local Transcription for Windows.">
+  <meta name="twitter:title" content="Ibis. Private, Local Transcription for Windows and macOS.">
   <meta name="twitter:description" content="Your recordings stay on your machine. Automatic AI transcription that never touches the internet.">
   <meta name="twitter:image" content="https://useibis.app/img/social-share.png">
   <link rel="canonical" href="https://useibis.app/">
@@ -24,7 +24,7 @@
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "Ibis",
-    "description": "Local Whisper transcription for Windows. Watches a folder and automatically transcribes every audio file using AI that runs entirely on your machine. No cloud. No subscription. Free, or a one-time purchase. Coming soon.",
+    "description": "Local Whisper transcription for Windows and macOS. Watches a folder and automatically transcribes every audio file using AI that runs entirely on your machine. No cloud. No subscription. Free, or a one-time purchase. Coming soon.",
     "url": "https://useibis.app",
     "applicationCategory": "ProductivityApplication",
     "operatingSystem": "Windows, macOS",
@@ -66,14 +66,14 @@
   <header class="transcript">
     <p class="caption"><span>Ibis</span> <span>A piece on private transcription</span> <span>October 2026</span></p>
     <h1>Your recordings stay <br>on your machine.</h1>
-    <p class="byline"><span>A local-first transcription tool for Windows</span> <span>Free, or $59 one-time for Pro</span></p>
+    <p class="byline"><span>A local-first transcription tool for Windows and macOS</span> <span>Free, or $59 one-time for Pro</span></p>
     <p class="lede numbered"><span class="lede-opener">Ibis watches a folder</span> on your computer and transcribes every audio file automatically, using a local Whisper model that runs entirely offline. Drop in a voice memo and a text file appears, and nothing leaves your computer.</p>
   </header>
 
   <article class="manuscript">
     <p>Cloud transcription services receive your recordings, process them on remote servers, and store them under terms of service you agreed to but probably did not read. The convenience is real, and so is the trade. For people whose audio is sensitive by profession or by preference, the trade has never been acceptable. The local alternatives, until recently, were either bad or inaccessible.</p>
 
-    <p>Ibis is the alternative. It uses OpenAI&rsquo;s Whisper models; the speech model downloads once at first launch and is verified by checksum. It runs on the CPU of an ordinary machine, with no GPU, no account, and no internet after that one-time download. The audio never moves.</p>
+    <p>Ibis is the alternative. It runs OpenAI&rsquo;s Whisper models through whisper.cpp on the CPU of an ordinary machine, with no GPU and no account. The offline installer includes the Base English model, and other models are optional downloads, each checked against its published checksum. The audio never moves.</p>
   </article>
 
 
@@ -86,7 +86,7 @@
   <article class="manuscript" id="how-it-works">
     <p>Point Ibis at a watch folder you choose. Every audio file you drop in becomes a transcript, automatically, while you do other things.</p>
 
-    <p>The setup is three steps. Point Ibis at a folder in Settings. Drop in any MP3, WAV, or M4A file. A transcript appears next to the recording, timestamped and named to match. A notification confirms the job is done. The original recording stays where you put it.</p>
+    <p>The setup is three steps. Point Ibis at a folder in Settings. Drop in a recording, and WAV, MP3, M4A, FLAC, AAC, and AIFF files open with Ibis alone. A transcript appears next to the recording, timestamped and named to match. The original recording stays where you put it.</p>
 
     <p>That is the entire interaction model. There is no batch to run and no queue to manage; the tool stays out of the way until a transcript appears.</p>
   </article>
@@ -103,9 +103,9 @@
   </div>
 
   <article class="manuscript">
-    <p>The privacy claim is structural, not aspirational. The Whisper model lives on your disk after a one-time, checksum-verified download. The watch-folder process runs locally. The transcripts are written to your disk. Recordings and transcripts can be encrypted at rest using <strong>age</strong> with X25519 keys, and originals are kept unless you explicitly choose secure removal. The secret key lives in the <strong>Windows Credential Manager</strong>, not in any file Ibis can read. We do not see it. We do not sync it.</p>
+    <p>The privacy claim is structural, not aspirational. The Base English model comes in the offline installer, and any other model is checked against its published checksum when you download it. The watch-folder process runs locally. The transcripts are written to your disk. Recordings and transcripts can be encrypted at rest using <strong>age</strong> with X25519 keys, and originals are kept unless you explicitly choose secure removal. The secret key is held in your operating system&rsquo;s keystore, the <strong>Windows Credential Manager</strong> or the <strong>macOS Keychain</strong>, not in a file. We do not see it. We do not sync it.</p>
 
-    <p>Whisper&rsquo;s models cover all <strong>99 languages</strong> it supports, and there is nothing to download per language. Once your chosen model is on disk, the whole multilingual capability is available offline.</p>
+    <p>The default model, Base English, reads English. For other languages, download the multilingual model once; it covers Whisper&rsquo;s <strong>99 languages</strong> and then works offline.</p>
   </article>
 
 
@@ -116,9 +116,9 @@
   </div>
 
   <article class="manuscript">
-    <p>Ibis is built on Whisper large-v3-turbo. We have not yet run and published our own evaluation, so we make no accuracy claim of our own here. When Ibis ships, its measured word-error rates will be published alongside the build they describe.</p>
+    <p>Ibis&rsquo;s default model is Whisper base.en, and Large v3 Turbo is an optional download. We have not yet run and published our own evaluation, so we make no accuracy claim of our own here. When Ibis ships, its measured word-error rates will be published alongside the build they describe.</p>
 
-    <p>A note on speed. Ibis runs on CPU, so expect roughly real-time transcription on consumer hardware. The rebuilt engine is being re-benchmarked before launch, and accuracy figures will be republished with it.</p>
+    <p>A note on speed. Ibis runs on the CPU, and its speed on consumer hardware is being measured on the release build, so this page makes no speed claim yet.</p>
 
     <p>A substantiation paper with the methodology, per-split breakdown and full reproducibility commands will be published against the shipping build.</p>
   </article>
@@ -135,7 +135,7 @@
   </div>
 
   <article class="manuscript">
-    <p>Ibis was built for the people who keep encountering the same problem. <em>Journalists</em> protect sources and need transcripts of interviews that should not pass through a third-party server. <em>Therapists and clinicians</em> handle session recordings under HIPAA constraints; Ibis processes locally and is built with the intention to support adherence to those rules. <em>Attorneys</em> work with privileged communications and depositions. <em>Researchers</em> bound by IRB protocols often cannot use cloud services for participant data. <em>Knowledge workers</em> want voice notes flowing into their second brains automatically. <em>Podcasters and creators</em> need transcripts for show notes and captions in seconds, offline.</p>
+    <p>Ibis was built for the people who keep encountering the same problem. <em>Journalists</em> protect sources and need transcripts of interviews that should not pass through a third-party server. <em>Therapists and clinicians</em> handle session recordings that should not pass through someone else&rsquo;s server, and Ibis transcribes them on their own computer. <em>Attorneys</em> work with privileged communications and depositions. <em>Researchers</em> bound by IRB protocols often cannot use cloud services for participant data. <em>Knowledge workers</em> want voice notes flowing into their second brains automatically. <em>Podcasters and creators</em> need transcripts for show notes and captions in seconds, offline.</p>
 
     <p>The tool does not care which of these you are. The transcript appears, locally, with a timestamp and a filename. The audio stays where it was.</p>
   </article>
@@ -165,8 +165,8 @@
       <span class="colophon-label">Every tier</span>
       <div class="colophon-price">Coming&nbsp;soon</div>
     </div>
-    <ul class="spec"><li>Free or one-time</li> <li>no subscription</li> <li>lifetime updates</li> <li>Windows and macOS.</li></ul>
-    <ul class="spec"><li>Automatic watch-folder transcription</li> <li>Whisper models downloaded once at first launch</li> <li>99 languages</li> <li>MP3, WAV, M4A</li> <li>plain text and .srt output</li> <li>no internet required after the one-time model download.</li></ul>
+    <ul class="spec"><li>Free or one-time</li> <li>no subscription</li> <li>updates within v1.x</li> <li>Windows and macOS.</li></ul>
+    <ul class="spec"><li>Automatic watch-folder transcription</li> <li>the Base English model, included in the offline installer</li> <li>99 languages with the multilingual model</li> <li>WAV, MP3, M4A, FLAC, AAC, and AIFF</li> <li>plain text, .srt, and Markdown transcripts, with Word, VTT, CSV, and JSON export</li> <li>no internet needed to activate or to transcribe.</li></ul>
     <a href="/beta/" class="colophon-buy">Early access</a>
   </section>
 
