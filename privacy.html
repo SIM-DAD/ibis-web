@@ -25,23 +25,25 @@
   <main class="page" id="main">
     <p class="page-eyebrow">Legal</p>
     <h1 class="page-title">Privacy Policy</h1>
-    <p class="page-meta"><span>Ibis</span> <span>SIM DAD LLC</span> <span>Effective October 15, 2026</span> <span>Version 1.1</span></p>
+    <p class="page-meta"><span>Ibis</span> <span>SIM DAD LLC</span> <span>Effective December 28, 2026</span> <span>Version 1.2</span></p>
 
     <p>This Privacy Policy describes how SIM DAD LLC (&ldquo;SIM DAD,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;) collects, uses, and protects information in connection with the Ibis desktop application and the Ibis website at <a href="https://useibis.app">useibis.app</a>. Ibis is a local Whisper-based audio transcription desktop app that runs entirely on your machine.</p>
 
     <h2>1. Information the Application Collects</h2>
     <p>Ibis processes all audio files and transcription entirely on your local machine. We do not collect, transmit, or store any of your audio files, transcripts, or usage data.</p>
-    <p>The only information transmitted from the application is during <strong>license key activation</strong>, which includes:</p>
+    <p>The application makes three kinds of network request, and none carries audio or text from your recordings:</p>
     <ul>
-      <li>Your email address (as provided during purchase)</li>
-      <li>A device identifier (used to enforce the activation limit)</li>
+      <li><strong>License check.</strong> Only when you enter a key and click Activate, Ibis sends your license key, the product name, and the version to SIM DAD LLC&rsquo;s own licensing service. Your key contains your name and email address. We record the date and version of the latest check. Ibis does not contact us when it starts or in the background. With no network, Ibis checks the key on your computer and still works.</li>
+      <li><strong>Model download.</strong> Only when you click Download, Ibis fetches a speech model from Hugging Face.</li>
+      <li><strong>Model list check.</strong> Only when you click Check for new models, Ibis fetches the current list from SIM DAD LLC.</li>
     </ul>
-    <p>This activation data is processed by SIM DAD LLC&rsquo;s own licensing service. No other data leaves your machine through the application.</p>
+    <p>As with any internet request, the receiving service can see your IP address. No other data leaves your machine through the application.</p>
 
     <h2>2. Information the Website Collects</h2>
     <p>The Ibis website at useibis.app may collect the following information:</p>
     <ul>
       <li><strong>Email address.</strong> If you voluntarily subscribe to our waitlist or mailing list, your email address is received via a Cloudflare Worker form endpoint and stored by Brevo, our email service provider, on the Ibis waitlist.</li>
+      <li><strong>Beta requests.</strong> If you ask for beta access, we store your email address, and your name and intended use if you give them, with our Cloudflare service. A copy is emailed to us through Brevo. If you are invited, Brevo also delivers the email with your key.</li>
       <li><strong>Analytics data.</strong> We do not use third-party analytics, and this site sets no analytics cookies. Each page sends a single, first-party, cookie-free page-view count to an endpoint we operate; it records only the page name and the date, is skipped entirely when your browser sends Do Not Track, and stores no IP address and no identifier.</li>
     </ul>
 
@@ -52,8 +54,9 @@
     <p>We use the following third-party services:</p>
     <ul>
       <li><strong>Gumroad.</strong> Payment processing only. Gumroad handles your purchase transaction. It does not issue, manage, or validate license keys, which are operated entirely by SIM DAD LLC. Their privacy policy is available at <a href="https://gumroad.com/privacy" target="_blank" rel="noopener">gumroad.com/privacy</a>.</li>
-      <li><strong>Cloudflare.</strong> Form-handling Worker for waitlist sign-ups. The Worker receives your email address and passes it to Brevo; Cloudflare does not retain submission contents beyond the time needed to pass them on. Their privacy policy is available at <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">cloudflare.com/privacypolicy</a>.</li>
-      <li><strong>Brevo.</strong> Storage of waitlist sign-ups. Their privacy policy is available at <a href="https://www.brevo.com/legal/privacypolicy/" target="_blank" rel="noopener">brevo.com/legal/privacypolicy</a>.</li>
+      <li><strong>Cloudflare.</strong> Form-handling Workers for waitlist sign-ups and beta requests, and our licensing service. For the waitlist, the Worker passes your email address to Brevo and does not keep it. Beta requests and license records are stored with Cloudflare. Their privacy policy is available at <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">cloudflare.com/privacypolicy</a>.</li>
+      <li><strong>Brevo.</strong> Storage of waitlist sign-ups, and delivery of beta request and license key emails. Their privacy policy is available at <a href="https://www.brevo.com/legal/privacypolicy/" target="_blank" rel="noopener">brevo.com/legal/privacypolicy</a>.</li>
+      <li><strong>Hugging Face.</strong> Hosts the speech models you choose to download from inside Ibis. Their privacy policy is available at <a href="https://huggingface.co/privacy" target="_blank" rel="noopener">huggingface.co/privacy</a>.</li>
       <li><strong>Google Workspace.</strong> Hosts our email, including messages you send to a simdadllc.com address. Their privacy policy is available at <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.</li>
     </ul>
 

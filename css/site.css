@@ -339,6 +339,7 @@ input::placeholder { color: var(--gutter); opacity: 1; }
 .form-page main > * { max-width: var(--measure); }
 .form-page .eyebrow { font: 400 1rem/1.4 var(--type); color: var(--gutter); margin-bottom: 0.5rem; }
 .form-page .lede { font-size: 1.125rem; color: var(--gutter); margin-bottom: 1.75rem; }
+.form-page p + p { margin-top: 0.75rem; }
 .form-page ul { padding-left: 1.25rem; margin-bottom: 2rem; }
 .form-page li { margin-bottom: 0.5rem; }
 .form-page hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
